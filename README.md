@@ -1,10 +1,31 @@
-**Alpha5Bot** est un bot multi-fonctions développé pour les projets **MediaWiki** afin d’automatiser certaines tâches de maintenance et d’amélioration des contenus.
-Le bot est développé principalement en **Python** avec **Pywikibot**, ainsi qu’en **JavaScript** pour certains scripts spécifiques.
+<div align="center">
 
-## Contenu
-| 🗂️ Dossier | Description |
-|---------|-------------|
-| [Vikidia](./Vikidia) | Contient les scripts, configurations et ressources dédiés au projet Vikidia |
+**MediaWiki Automation Bot**
 
-## Contact 
-**Bahati11 :** spambahati11@gmail.com & bahati11@lilo.org
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pywikibot](https://img.shields.io/badge/Pywikibot-blue?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+*La maintenance et l'amélioration des contenus MediaWiki.*
+
+</div>
+
+## À propos
+
+**Alpha5Bot** est un bot multifonction développé pour automatiser les tâches de maintenance des projets MediaWiki. Il utilise principalement Python, Pywikibot et JavaScript.
+
+## Structure
+
+| Dossier | Description |
+|:---|:---|
+| [Vikidia](./Vikidia) | Scripts et ressources dédiés à Vikidia. |
+
+## Développeur
+
+**Bahati11** : bahati11@mailo.com
+
+---
+
+<div align="center">
+  <sub>Alpha5Bot · Developed by Bahati11</sub>
+</div>
