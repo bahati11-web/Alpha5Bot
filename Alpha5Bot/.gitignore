@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+config.py
+**/config.py
+Vikidia/storage/*.json
+Vikidia/storage/*.txt
+!Vikidia/storage/vide.txt
+!Vikidia/storage/.keep

@@ -1,0 +1,1 @@
+"""Modules for French Vikidia."""
