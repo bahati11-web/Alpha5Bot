@@ -2,8 +2,6 @@
 
 # Alpha5Bot
 
-**Un bot Pywikibot pour automatiser la maintenance de Vikidia**
-
 <p>
   <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white&style=for-the-badge" alt="Python 3">
   <img src="https://img.shields.io/badge/Pywikibot-11.8-2ea44f?logo=wikipedia&logoColor=white&style=for-the-badge" alt="Pywikibot 11.8">
